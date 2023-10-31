@@ -13,16 +13,33 @@
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![An image of a bird. ](
+![An image of a bird. ](https://github.com/Monali92/Monali/blob/main/Capture.PNG)
 
 
 ## Heading 2
-https://github.com/Monali92/Monali/blob/main/Capture.PNG
+
 
 
 
 ### This is a long title for a place to link to
 Welcome to the writing samples-2 wiki!
 
+[chatterjee.dhruv3@gmail.com](mailto:chatterjee.dhruv3@gmail.com)
+[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 
-[chatterjee.dhruv3@gmail.com](mailto: chatterjee.dhruv3@gmail.com)
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+<div align="left">
+      <a href="
+https://www.youtube.com/watch?v=om_1599v70c&list=RDEMqoGUgNWsf_NaVYG4SU5N8g&start_radio=1">
+         <img src="
+https://www.youtube.com/watch?v=om_1599v70c&list=RDEMqoGUgNWsf_NaVYG4SU5N8g&start_radio=1/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
+
