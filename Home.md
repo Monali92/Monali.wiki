@@ -34,12 +34,11 @@ Welcome to the writing samples-2 wiki!
 </div>
 
 <div align="left">
-      <a href="
-https://www.youtube.com/watch?v=om_1599v70c&list=RDEMqoGUgNWsf_NaVYG4SU5N8g&start_radio=1">
-         <img src="
-https://www.youtube.com/watch?v=om_1599v70c&list=RDEMqoGUgNWsf_NaVYG4SU5N8g&start_radio=1/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=2e9_jfzFr0g">
+         <img src="https://img.youtube.com/vi/2e9_jfzFr0g/0.jpg" style="width:100%;">
       </a>
 </div>
+
 
 
 
